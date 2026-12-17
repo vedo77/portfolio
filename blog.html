@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog | Vedad Vehabović</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="stil.css" />
+    <link rel="icon" href="slike/ikona.svg" type="image/svg+xml" />
+  </head>
+  <body id="vrh">
+    <header>
+      <a class="preskoci" href="#sadrzaj">Preskoči na sadržaj</a>
+      <div class="traka">
+        <a class="logo" href="index.html">Vedad Vehabović</a>
+        <nav aria-label="Glavna navigacija">
+          <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="blog.html" aria-current="page">Blog</a></li>
+            <li><a href="vjestine.html">Vještine</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="sadrzaj">
+      <section>
+        <h1>Blog</h1>
+
+        <article class="objava">
+          <h2>Dvije godine poslije kursa</h2>
+          <p><time datetime="2026-12-11">11. decembar 2026.</time></p>
+          <p>
+            Kurs HTML-a i CSS-a završio sam prije dvije godine u Kulturnom centru Kralj Fahd, s maksimalnim brojem bodova. Poslije toga ga nisam puno koristio, pa mi je predmet Web programiranje došao kao dobro ponavljanje.
+          </p>
+          <details>
+            <summary>Pročitaj više</summary>
+            <p>
+              Dosta toga sam zaboravio, a dosta mi se vratilo čim sam počeo pisati kod. Najviše sam morao ponovo učiti kako se piše forma. Učim i stvari koje na kursu nisam radio, kao što su java script i korištenje varijabli.
+            </p>
+          </details>
+        </article>
+
+        <article class="objava">
+          <h2>Kako sam radio ovaj portfolio</h2>
+          <p><time datetime="2026-12-12">12. decembar 2026.</time></p>
+          <p>
+            Portfolio sam radio za predmet Web programiranje na PMF-u, bez biblioteka i bez JavaScripta. Prvo sam odlučio koje stranice mi trebaju, pa tek onda pisao kod.
+          </p>
+          <details>
+            <summary>Pročitaj više</summary>
+            <p>Najviše sam naučio na rasporedu stranice. Grid drži podnožje na dnu čak i kad je sadržaja malo, a flexbox slaže navigaciju u zaglavlju. Sljedeći put bih prvo napravio verziju za telefon, pa tek onda za računar.</p>
+          </details>
+        </article>
+
+        <article class="objava">
+          <h2>Centriranje diva</h2>
+          <p><time datetime="2026-12-14">14. decembar 2026.</time></p>
+          <p>
+            Šala o centriranju diva je stara, ali ima razlog: postoji više načina i svaki radi samo u nekom slučaju.
+          </p>
+          <details>
+            <summary>Pročitaj više</summary>
+            <p>
+              Najlakše je roditelju dati <code>display: flex</code>, pa <code>justify-content: center</code> za vodoravno i <code>align-items: center</code> za okomito. Roditelj mora imati visinu, inače nema šta da se centrira okomito. Za samo vodoravno centriranje bloka dovoljno je zadati širinu i <code>margin: 0 auto</code>.
+            </p>
+          </details>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="traka">
+        <p>&copy; 2026 Vedad Vehabović. Slike u galeriji: vlastiti screenshotovi.</p>
+        <nav aria-label="Podnožje">
+          <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="blog.html" aria-current="page">Blog</a></li>
+            <li><a href="vjestine.html">Vještine</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="#vrh">Nazad na vrh</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

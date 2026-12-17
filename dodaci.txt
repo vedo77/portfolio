@@ -1,0 +1,5 @@
+1. Link "Preskoči na sadržaj": sakriven je iznad ekrana i pojavi se kad pritisneš Tab na bilo kojoj stranici.
+2. Glatko skrolanje i link "Nazad na vrh" u podnožju (scroll-behavior: smooth na html).
+3. Blog objave imaju "Pročitaj više" koje se otvara bez JavaScripta (details i summary).
+4. Vještine imaju i vizualni nivo (element meter) uz broj, na stranici Vještine.
+5. Prilagođena boja označenog teksta (::selection) i crvenkasta pozadina polja kad je unos neispravan (:user-invalid).
